@@ -2,4 +2,4 @@ Welcome to the tinydb wiki!
 
 #Geting started
 coding examples
-clear a database to tinydb
+``clear a table`` to tinydb
