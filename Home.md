@@ -1,3 +1,3 @@
 # The TinyDB Wiki
 
-- [[Notable uses|notable-uses]]
+- [[Used by|used-by]]
