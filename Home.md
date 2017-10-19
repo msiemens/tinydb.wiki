@@ -1,5 +1,3 @@
-Welcome to the tinydb wiki!
+# The TinyDB Wiki
 
-#Geting started
-[clear table](https://github.com/msiemens/tinydb/wiki/Clear-a-table.)
-``clear a table`` to tinydb
+- [[Notable uses|notable-uses]]
