@@ -1,12 +1,36 @@
-TinyDB is used by the following projects/sites/organizations:
+## TinyDB is used by the following projects/sites/organizations (use the following key to determine development status):
 
-- [Cosmic Ray: mutation testing for Python](https://github.com/sixty-north/cosmic-ray)     [![Generic badge](https://img.shields.io/badge/Maintenance-Yes-green.svg)](httpds://shields.io/)
+
+[![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/) Commits within the last 3 months
+
+[![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/) No commits within the last 3 months
+
+[![Generic badge](https://img.shields.io/badge/Active-No-red.svg)](httpds://shields.io/) Declared as no longer under development by the maintainer (listed for interest)
+
+### Projects
+
+- [Larigira](https://github.com/boyska/larigira)      [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+
+    A radio automation based on MPD. Larigira will sit right to your mpd player and will keep your playlist never empty. 
+    It will also manage a db of "events", so that you can schedule shows, play jingles every X minutes, etc.
+
+- [Cosmic Ray: mutation testing for Python](https://github.com/sixty-north/cosmic-ray)     [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
 
   "Four human beings -- changed by space-born cosmic rays into something more than merely human." — The Fantastic Four
 
   Cosmic Ray is a mutation testing tool for Python 3. 
 
-- [recipy](https://github.com/recipy/recipy)     [![Generic badge](https://img.shields.io/badge/Maintenance-Possibly-orange.svg)](httpds://shields.io/)
+- [IPToCC: Get ISO country code of IPv4/IPv6 address.](https://github.com/Code-ReaQtor/IPToCC) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+        
+    Address lookup is done locally.   
+    
+    No external API call.
+    
+    No paid GeoIP service.
+    
+    Read The Free and Simple Way To Know Who Visits Your Site.
+
+- [recipy](https://github.com/recipy/recipy)     [![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/)
 
   Imagine the situation: You’ve written some wonderful Python code which produces a beautiful graph as an output. You save 
   that graph, naturally enough, as `graph.png`. You run the code a couple of times, each time making minor modifications. 
@@ -15,8 +39,32 @@ TinyDB is used by the following projects/sites/organizations:
   of time trying to work out how you created it, or even give up and never use it in that journal paper that will win you 
   a Nobel Prize…
 
+### Libraries
 
-- [Artemis: Async Restful TinyDB Models](https://github.com/oakfang/artemis) [![Generic badge](https://img.shields.io/badge/Maintenance-Possibly-yellow.svg)](httpds://shields.io/)
+- [aiotinydb: asyncio compatibility shim for tinydb](https://github.com/ASMfreaK/aiotinydb)     [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
 
-_Are you using TinyDB in your project? Add it to this list._
+- [tinydb-git](https://github.com/mbr/tinydb-git)     [![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/)
+
+   A storage backend for tinydb that stores database changes inside a git branch (as a storage backend)
+
+- [tinymodel](https://github.com/sharma7n/tinymodel)     [![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/)
+
+   A wrapper around TinyDB for easy JSON serialization and deserialization.
+
+- [Artemis: Async Restful TinyDB Models](https://github.com/oakfang/artemis) [![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/)
+
+- [tinydb-jsonorm](https://github.com/abnerjacobsen/tinydb-jsonorm) [![Generic badge](https://img.shields.io/badge/Active-Possibly-orange.svg)](httpds://shields.io/)
+
+   A library based on jsonmodels that adds some ORM features and another few conveniences to TinyDB with Json storage
+   and tinydb-smartcache enabled.
+
+- [tinykit: A toolkit for TinyDB with additional features (transaction, model, etc)](https://github.com/iromli/tinykit) [![Generic badge](https://img.shields.io/badge/Active-No-red.svg)](httpds://shields.io/)
+
+
+### Sites
+
+### Organizations
+
+
+### _Are you using TinyDB in your project? Add it to this list._
 
