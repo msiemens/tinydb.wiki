@@ -65,6 +65,4 @@
 
 ### Organizations
 
-
 ### _Are you using TinyDB in your project? Add it to this list._
-
