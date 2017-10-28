@@ -9,6 +9,20 @@
 
 ### Projects
 
+- [Quokka](https://github.com/rochacbruno/quokka_ng) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+
+     ![Quokka](https://github.com/rochacbruno/quokka_ng/raw/master/docs/emoji_small.png)
+
+     Quokka is a Content Management Framework written in Python.
+
+    A lightweight framework to build CMS (Content Management System) as websites, portals, blogs, applications and 
+    anything related to publishing content to the web.
+
+    Quokka is not limited to CMS area, it is also possible to create Quokka extensions to provide any kind of web 
+    application based on Python and Flask.
+
+    Quokka can also (optionally) generate a static website from the contents generated in its admin interface.
+
 - [Larigira](https://github.com/boyska/larigira)      [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
 
     A radio automation based on MPD. Larigira will sit right to your mpd player and will keep your playlist never empty. 
