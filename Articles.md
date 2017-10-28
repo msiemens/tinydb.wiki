@@ -1,2 +1,2 @@
-- [TinyDB: A tiny document db written in Python - a Talk by Markus Siemens](https://talkpython.fm/episodes/show/80/tinydb-a-tiny-document-db-written-in-python?utm_content=buffer27d33&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
+- [TinyDB: A tiny document db written in Python - an Interview with Markus Siemens](https://talkpython.fm/episodes/show/80/tinydb-a-tiny-document-db-written-in-python?utm_content=buffer27d33&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 - [Inbound voice call campaign tracking with Nexmo virtual numbers and Mixpanel](https://www.nexmo.com/blog/2017/08/03/inbound-voice-call-campaign-tracking-dr/)
