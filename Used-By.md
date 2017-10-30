@@ -9,6 +9,14 @@
 
 ### Projects
 
+
+- [DasPanel](https://daspanel.com/) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+
+     ![DasPanel](https://raw.githubusercontent.com/daspanel/daspanel/master/img/daspanel-banner.png)
+      
+     DASPANEL is a proposal for a new model of development and hosting of websites. This is the first version of 
+     Daspanel. It is an exciting step forward towards making an hosting control panel using Docker.
+
 - [Quokka](https://github.com/rochacbruno/quokka_ng) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
 
      ![Quokka](https://github.com/rochacbruno/quokka_ng/raw/master/docs/emoji_small.png)
