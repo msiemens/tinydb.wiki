@@ -61,11 +61,11 @@
   of time trying to work out how you created it, or even give up and never use it in that journal paper that will win you 
   a Nobel Prize…
 
-- [etm: event and task manager](https://github.com/dagraham/etm-dgraham)    [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+- [etm: event and task manager](https://github.com/dagraham/etm-dgraham)     [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
 
-![etm](https://raw.githubusercontent.com/dagraham/etm-dgraham/master/etmlogo_small.png)
+     ![etm](https://raw.githubusercontent.com/dagraham/etm-dgraham/master/etmlogo_small.png)
 
-  This application provides a format for using plain text entries to create events, tasks and other items and a prompt_toolkit based interface for creating and modifying items as well as viewing them. TinyDB provides the data store. 
+     This application provides a format for using plain text entries to create events, tasks and other items and a prompt_toolkit based interface for creating and modifying items as well as viewing them. TinyDB provides the data store. 
 
 ### Libraries
 
