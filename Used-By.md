@@ -67,6 +67,10 @@
 
      This application provides a format for using plain text entries to create events, tasks and other items and a prompt_toolkit based interface for creating and modifying items as well as viewing them. TinyDB provides the data store. 
 
+- [financeager](https://github.com/pylipp/financeager) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+
+  `financeager` is a command-line program for organizing of your earnings and expenses. It can be configured to interact with a flask webservice.
+
 ### Libraries
 
 - [aiotinydb: asyncio compatibility shim for tinydb](https://github.com/ASMfreaK/aiotinydb)     [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
