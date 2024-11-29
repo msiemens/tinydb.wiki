@@ -71,6 +71,11 @@
 
   `financeager` is a command-line program for organizing of your earnings and expenses. It can be configured to interact with a flask webservice.
 
+- [URL Shortner 🔗](https://github.com/ShubhamKaudewar/URL_Shortner) [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
+
+  It is a core functionality that replicates services like Bit.ly and TinyURL, allowing users to input a long URL and receive a shortened version. This shortened link, when accessed in a browser, seamlessly redirects to the original URL.
+
+
 ### Libraries
 
 - [aiotinydb: asyncio compatibility shim for tinydb](https://github.com/ASMfreaK/aiotinydb)     [![Generic badge](https://img.shields.io/badge/Active-Yes-green.svg)](httpds://shields.io/)
